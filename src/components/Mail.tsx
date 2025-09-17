@@ -1,6 +1,6 @@
 
-const Header: React.FC = () => {
-  return <div>Welcome to Home</div>;
+const Mail: React.FC = () => {
+  return <div></div>;
 };
 
-export default Header;
+export default Mail;

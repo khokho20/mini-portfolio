@@ -1,10 +1,6 @@
 
-const Footer = () => {
-  return (
-    <div>
-      <p>© 2023 My Portfolio. All rights reserved.</p>
-    </div>
-  )
-}
+const Footer: React.FC = () => {
+  return <div></div>;
+};
 
 export default Footer;

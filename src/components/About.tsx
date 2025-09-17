@@ -1,10 +1,6 @@
-const About = () => {
-  return (
-    <div>
-      <h2>About Me</h2>
-      <p>This is the about section of my portfolio.</p>
-    </div>
-  )
-}
+
+const About: React.FC = () => {
+  return <div></div>;
+};
 
 export default About;
